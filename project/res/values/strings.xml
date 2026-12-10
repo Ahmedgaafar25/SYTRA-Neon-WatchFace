@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_face_name">SYTRA Neon</string>
+    <string name="brand_name">S Y T R A</string>
+    <string name="color_label">الألوان</string>
+    <string name="color_theme_0">سماوي وبنفسجي</string>
+    <string name="color_theme_1">برتقالي</string>
+    <string name="color_theme_2">أخضر</string>
+    <string name="color_theme_3">أزرق ووردي</string>
+    <string name="steps_label">STEPS</string>
+    <string name="bpm_label">BPM</string>
+</resources>
